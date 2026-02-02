@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richardson Sarfo-Yeboah | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Interactive canvas background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation">
+    <a href="#home" class="nav-logo">RSY</a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#qualifications">Qualifications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section section-home">
+      <div class="section-inner section-home-inner">
+        <div class="home-hero">
+          <div class="home-content">
+            <h1 class="home-title">
+              <span class="title-line">Richardson</span>
+              <span class="title-line">Sarfo-Yeboah</span>
+            </h1>
+            <p class="home-subtitle">
+              <span class="rotating-text" data-strings='["Biology & Brain Sciences","Tumor Virology & Cancer Biology","Bioinformatics & Genomics","Translating Research into Impact"]'></span>
+              <span class="cursor">|</span>
+            </p>
+            <p class="home-tagline fade-in-out-text">Bridging molecular biology, neuroscience, and global health.</p>
+            <div class="home-cta">
+              <a href="image/rr.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-resume">Resume</a>
+              <a href="#contact" class="btn btn-outline">Contact</a>
+            </div>
+          </div>
+          <div class="home-profile-wrap">
+            <div class="home-profile-ring">
+              <div class="home-profile-rings">
+                <span class="ring ring-1"></span>
+                <span class="ring ring-2"></span>
+                <span class="ring ring-3"></span>
+              </div>
+              <img src="image/zz.jpeg" alt="Richardson Sarfo-Yeboah" class="home-profile-img" />
+            </div>
+          </div>
+        </div>
+        <aside class="home-socials" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/richardson-sarfo-yeboah-79391b277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </aside>
+        <footer class="section-footer section-footer-home">
+          <a href="https://www.linkedin.com/in/richardson-sarfo-yeboah-79391b277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-about">
+      <div class="section-inner">
+        <h2 class="section-title" data-animate>About Me</h2>
+        <div class="about-grid">
+          <div class="about-image-wrap" data-animate>
+            <div class="about-image-frame">
+              <img src="image/zz.jpeg" alt="Richardson Sarfo-Yeboah" class="about-image" />
+              <div class="about-image-glow"></div>
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="about-text fade-in-text" data-animate>
+              I am a <strong>Biology (Brain and Cognitive Sciences)</strong> undergraduate at NYU Abu Dhabi with minors in African Studies and Psychology. I am interested in how science can improve health outcomes across diverse communities. My work bridges molecular biology, neuroscience, and global health, with a focus on translating research into real clinical and public health impact.
+            </p>
+            <p class="about-text fade-in-text" data-animate>
+              My research spans <strong>tumor virology</strong>, <strong>cancer biology</strong>, and <strong>bioinformatics</strong>. I have studied high-risk HPV strains linked to cervical cancer at the International Centre for Genetic Engineering and Biotechnology (ICGEB) in Italy and currently investigate protein translation in breast cancer cells under simulated microgravity at the Lab for Immuno Bioengineering Research and Applications (LIBRA). I am also involved in synthetic biology through NYUAD's iGEM team and have experience analyzing large-scale genomic datasets using R and Python.
+            </p>
+            <p class="about-text fade-in-text" data-animate>
+              Beyond the lab, I lead student initiatives in medicine and health, mentor aspiring pre-health students, and volunteer in mental health and cancer awareness advocacy.
+            </p>
+            <div class="about-tags" data-animate>
+              <span class="tag">Molecular Biology</span>
+              <span class="tag">Neuroscience</span>
+              <span class="tag">Bioinformatics</span>
+              <span class="tag">R & Python</span>
+              <span class="tag">iGEM</span>
+              <span class="tag">Global Health</span>
+            </div>
+        </div>
+        </div>
+        <footer class="section-footer">
+          <a href="https://www.linkedin.com/in/richardson-sarfo-yeboah-79391b277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+
+    <!-- QUALIFICATIONS -->
+    <section id="qualifications" class="section section-qualifications">
+      <div class="section-inner">
+        <h2 class="section-title" data-animate>Qualifications</h2>
+        <div class="qual-grid">
+          <div class="qual-block" data-animate>
+            <h3 class="qual-heading">Education</h3>
+            <div class="qual-item">
+              <h4>Biology (Brain and Cognitive Sciences)</h4>
+              <p class="qual-org">NYU Abu Dhabi</p>
+              <p class="qual-meta">Minors: African Studies, Psychology</p>
+            </div>
+            <div class="qual-item">
+              <h4>High School</h4>
+              <p class="qual-org">Adisadel College</p>
+              <p class="qual-meta">Class of 2022</p>
+            </div>
+          </div>
+          <div class="qual-block" data-animate>
+            <h3 class="qual-heading">Experience & Research</h3>
+            <div class="qual-item">
+              <h4>Research — Protein Translation & Microgravity</h4>
+              <p class="qual-org">Lab for Immuno Bioengineering Research and Applications (LIBRA)</p>
+              <p class="qual-meta">Breast cancer cells, simulated microgravity</p>
+            </div>
+            <div class="qual-item">
+              <h4>Research — High-Risk HPV & Cervical Cancer</h4>
+              <p class="qual-org">International Centre for Genetic Engineering and Biotechnology (ICGEB), Italy</p>
+              <p class="qual-meta">Tumor virology, cancer biology</p>
+            </div>
+            <div class="qual-item">
+              <h4>Synthetic Biology</h4>
+              <p class="qual-org">NYUAD iGEM Team</p>
+              <p class="qual-meta">Team member</p>
+            </div>
+          </div>
+        </div>
+        <footer class="section-footer">
+          <a href="https://www.linkedin.com/in/richardson-sarfo-yeboah-79391b277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+
+    <!-- PROJECTS / EXPERIENCE -->
+    <section id="projects" class="section section-projects">
+      <div class="section-inner">
+        <h2 class="section-title" data-animate>Projects & Experience</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-animate>
+            <div class="project-icon">🧬</div>
+            <h3>ICGEB — HPV & Cervical Cancer</h3>
+            <p>Studied high-risk HPV strains linked to cervical cancer at the International Centre for Genetic Engineering and Biotechnology in Italy. Tumor virology and cancer biology focus.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <div class="project-icon">🔬</div>
+            <h3>LIBRA — Breast Cancer & Microgravity</h3>
+            <p>Investigating protein translation in breast cancer cells under simulated microgravity at the Lab for Immuno Bioengineering Research and Applications.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <div class="project-icon">🧪</div>
+            <h3>NYUAD iGEM</h3>
+            <p>Synthetic biology projects as part of NYU Abu Dhabi's iGEM team, applying engineering principles to biological systems.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <div class="project-icon">📊</div>
+            <h3>Genomic Data Analysis</h3>
+            <p>Analysis of large-scale genomic datasets using R and Python for research and bioinformatics applications.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <div class="project-icon">👥</div>
+            <h3>Student Initiatives & Mentorship</h3>
+            <p>Leading initiatives in medicine and health; mentoring aspiring pre-health students.</p>
+          </article>
+          <article class="project-card" data-animate>
+            <div class="project-icon">💚</div>
+            <h3>Advocacy & Volunteering</h3>
+            <p>Mental health and cancer awareness advocacy and volunteer work in the community.</p>
+          </article>
+        </div>
+        <footer class="section-footer">
+          <a href="https://www.linkedin.com/in/richardson-sarfo-yeboah-79391b277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-contact">
+      <div class="section-inner">
+        <h2 class="section-title" data-animate>Get In Touch</h2>
+        <p class="contact-intro" data-animate>I'm open to discussing research collaborations, mentorship, or opportunities in health and science.</p>
+        <div class="contact-links" data-animate>
+          <a href="mailto:rds10044@nyu.edu" class="contact-item">
+            <span class="contact-icon">📧</span>
+            <span>rds10044@nyu.edu</span>
+          </a>
+          <a href="tel:+16464234452" class="contact-item">
+            <span class="contact-icon">📱</span>
+            <span>+(646) 423-4452</span>
+          </a>
+        </div>
+        <form class="contact-form" data-animate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <footer class="section-footer">
+          <a href="https://www.linkedin.com/in/richardson-sarfo-yeboah-79391b277?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
